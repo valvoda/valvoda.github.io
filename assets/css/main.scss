@@ -23,3 +23,15 @@ $max-content-width: {{ site.max_width }};
   "tabler-icons/tabler-icons-filled.scss",
   "tabler-icons/tabler-icons-outline.scss"
 ;
+
+// Site link accents drawn from the profile portrait's sage background.
+:root {
+  --global-theme-color: #4f684d;
+  --global-hover-color: var(--global-theme-color);
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #718c6d;
+  --global-hover-color: var(--global-theme-color);
+  --global-hover-text-color: #{$black-color};
+}
