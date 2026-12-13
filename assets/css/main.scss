@@ -42,11 +42,3 @@ html[data-theme="dark"] {
     font-weight: 400;
   }
 }
-
-html[data-theme="dark"] .post {
-  .desc a,
-  article a {
-    text-decoration: underline;
-    text-underline-offset: 0.17em;
-  }
-}
