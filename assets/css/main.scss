@@ -26,12 +26,27 @@ $max-content-width: {{ site.max_width }};
 
 // Site link accents drawn from the profile portrait's sage background.
 :root {
-  --global-theme-color: #4f684d;
+  --global-theme-color: #53774e;
   --global-hover-color: var(--global-theme-color);
 }
 
 html[data-theme="dark"] {
-  --global-theme-color: #718c6d;
+  --global-theme-color: #9ab394;
   --global-hover-color: var(--global-theme-color);
   --global-hover-text-color: #{$black-color};
+}
+
+.post {
+  .desc a,
+  article a {
+    font-weight: 400;
+  }
+}
+
+html[data-theme="dark"] .post {
+  .desc a,
+  article a {
+    text-decoration: underline;
+    text-underline-offset: 0.17em;
+  }
 }
