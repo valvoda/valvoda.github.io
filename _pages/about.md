@@ -6,7 +6,7 @@ subtitle: '<a href="https://deepmind.google/">Research at Google DeepMind</a>'
 
 profile:
   align: left
-  image: prof_pic.jpg
+  image: josef-sage.png
   image_circular: false # crops the image to make it circular
 
 news: false # includes a list of news items
